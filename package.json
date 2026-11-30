@@ -1,0 +1,40 @@
+{
+  "name": "asc470-debt-schedule-mca-apr-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for multi-loan GAAP debt rollforwards ($0.00 tie-out), ASC 470-10-50-1 5-year maturity footnotes, ASC 470-10-45-1 covenant breach CPLTD acceleration, ASC 835-30 debt issuance cost amortization, Actual/360 vs. Actual/365 accrued interest, balanced QBO/Xero/NetSuite adjusting JEs, and MCA Factor-Rate True-APR IRR solver.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./engine": "./src/engine.mjs"
+  },
+  "bin": {
+    "asc470-debt": "./bin/cli.mjs",
+    "debtschedule": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "asc-470",
+    "debt-schedule",
+    "loan-amortization",
+    "mca-apr",
+    "accounting",
+    "cfo",
+    "finance",
+    "gaap",
+    "cli",
+    "nodejs"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://debtschedule.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/asc470-debt-schedule-mca-apr-cli.git"
+  }
+}
